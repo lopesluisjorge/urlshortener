@@ -13,3 +13,6 @@ spring:
       idle-timeout: 30000
       max-lifetime: 600000
       connection-timeout: 30000
+
+  jpa:
+    open-in-view: false
